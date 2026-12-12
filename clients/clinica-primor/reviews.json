@@ -17,6 +17,16 @@
       "source": "google"
     },
     {
+      "id": "places/ChIJ5XmSqLYdzpQRUNSEn94Ip_8/reviews/Ci9DQUlRQUNvZENodHljRjlvT20xT1V6TldVVXR2VWxsNlgwcEtRM2hyT0U5UVRXYxAB",
+      "name": "Fatima Caires",
+      "rating": 5,
+      "date": "2026-09-24",
+      "text": "Adoreiii o atendimento da clínica primor,tem uma equipe atenciosa,e todos muito educados....com certeza será a minha prioridade para os meus próximos exames e indicarei para amigos e parentes que precisarem... obrigada pela atenção e o carinho com os clientes",
+      "photo": "https://lh3.googleusercontent.com/a/ACg8ocId8wVxlFKECdDqyjDl9pyPQTzzyV6dPb9IhnL_3mwxYvjsTg=s128-c0x00000000-cc-rp-mo-ba3",
+      "author_url": "https://www.google.com/maps/contrib/112487652774090548076/reviews",
+      "source": "google"
+    },
+    {
       "id": "places/ChIJ5XmSqLYdzpQRUNSEn94Ip_8/reviews/Ci9DQUlRQUNvZENodHljRjlvT25GbFMwbGhVRjlKZDJ4T05VRm1kM1ZOVDNWSWJHYxAB",
       "name": "Bella maria",
       "rating": 5,
@@ -68,5 +78,5 @@
     }
   ],
   "source": "Google Places API",
-  "last_updated": "2026-11-30T22:01:04.461Z"
+  "last_updated": "2026-12-12T02:12:48.892Z"
 }
